@@ -2,6 +2,80 @@
   "status": "OK",
   "result": [
     {
+      "id": 403842660,
+      "contestId": 1350,
+      "creationTimeSeconds": 1798395689,
+      "relativeTimeSeconds": 2147483647,
+      "problem": {
+        "contestId": 1350,
+        "index": "B",
+        "name": "Orac and Models",
+        "type": "PROGRAMMING",
+        "points": 1000.0,
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "math",
+          "number theory"
+        ]
+      },
+      "author": {
+        "contestId": 1350,
+        "participantId": 253101178,
+        "members": [
+          {
+            "handle": "Linw04207"
+          }
+        ],
+        "participantType": "PRACTICE",
+        "ghost": false,
+        "startTimeSeconds": 1589286900
+      },
+      "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "testset": "TESTS",
+      "passedTestCount": 37,
+      "timeConsumedMillis": 46,
+      "memoryConsumedBytes": 0
+    },
+    {
+      "id": 403842047,
+      "contestId": 1350,
+      "creationTimeSeconds": 1798395250,
+      "relativeTimeSeconds": 2147483647,
+      "problem": {
+        "contestId": 1350,
+        "index": "B",
+        "name": "Orac and Models",
+        "type": "PROGRAMMING",
+        "points": 1000.0,
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "math",
+          "number theory"
+        ]
+      },
+      "author": {
+        "contestId": 1350,
+        "participantId": 253101178,
+        "members": [
+          {
+            "handle": "Linw04207"
+          }
+        ],
+        "participantType": "PRACTICE",
+        "ghost": false,
+        "startTimeSeconds": 1589286900
+      },
+      "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "testset": "TESTS",
+      "passedTestCount": 37,
+      "timeConsumedMillis": 109,
+      "memoryConsumedBytes": 0
+    },
+    {
       "id": 403741510,
       "contestId": 431,
       "creationTimeSeconds": 1798302858,
