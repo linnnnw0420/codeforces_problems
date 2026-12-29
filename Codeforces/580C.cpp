@@ -14,21 +14,22 @@ struct node{
     node(bool c) : cat(c) {}
 };
 
-int dfs(node start, int catnum, int m, int parent) {
+int dfs(const node *start, int catnum, int m, int parent) {
     int ans = 0;
-    if (start.cat){
+    if (start->cat){
         ++catnum;
         if (catnum > m){
             return 0;
         }
     }
     else catnum = 0;
-    if (start.leaf.empty()) return 1;
-    for (int i = 0; i < start.leaf.size(); ++i) {
-        if (start.index == i) continue;
-        ans += dfs(*start.leaf[i], catnum, m, start.index);
+    bool isLeaf = true;
+    for (auto nxt : start->leaf) {
+        if (nxt->index == parent) continue;
+        isLeaf = false;
+        ans += dfs(nxt, catnum, m, start->index);
     }
-    return ans;
+    return isLeaf ? 1 : ans;
 }
 int main() {
     ios::sync_with_stdio(false);
@@ -48,8 +49,7 @@ int main() {
         a[p - 1].leaf.push_back(&a[l - 1]);
         a[l - 1].leaf.push_back(&a[p - 1]);
     }
-    vector<bool> visited(n);
-    int ans = dfs(a[0], 0, m, -1);
+    int ans = dfs(&a[0], 0, m, -1);
     std::cout << ans;
 
 
