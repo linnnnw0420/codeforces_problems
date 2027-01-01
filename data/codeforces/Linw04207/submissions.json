@@ -2,6 +2,80 @@
   "status": "OK",
   "result": [
     {
+      "id": 404243339,
+      "contestId": 1428,
+      "creationTimeSeconds": 1798761643,
+      "relativeTimeSeconds": 2147483647,
+      "problem": {
+        "contestId": 1428,
+        "index": "C",
+        "name": "ABBB",
+        "type": "PROGRAMMING",
+        "points": 1000.0,
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "data structures",
+          "greedy",
+          "strings"
+        ]
+      },
+      "author": {
+        "contestId": 1428,
+        "participantId": 253398741,
+        "members": [
+          {
+            "handle": "Linw04207"
+          }
+        ],
+        "participantType": "PRACTICE",
+        "ghost": false,
+        "startTimeSeconds": 1602939900
+      },
+      "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "testset": "TESTS",
+      "passedTestCount": 31,
+      "timeConsumedMillis": 46,
+      "memoryConsumedBytes": 0
+    },
+    {
+      "id": 404243010,
+      "contestId": 1607,
+      "creationTimeSeconds": 1798760126,
+      "relativeTimeSeconds": 2147483647,
+      "problem": {
+        "contestId": 1607,
+        "index": "D",
+        "name": "Blue-Red Permutation",
+        "type": "PROGRAMMING",
+        "rating": 1300,
+        "tags": [
+          "greedy",
+          "math",
+          "sortings"
+        ]
+      },
+      "author": {
+        "contestId": 1607,
+        "participantId": 253394600,
+        "members": [
+          {
+            "handle": "Linw04207"
+          }
+        ],
+        "participantType": "PRACTICE",
+        "ghost": false,
+        "startTimeSeconds": 1635863700
+      },
+      "programmingLanguage": "C++23 (GCC 14-64, msys2)",
+      "verdict": "OK",
+      "testset": "TESTS",
+      "passedTestCount": 13,
+      "timeConsumedMillis": 78,
+      "memoryConsumedBytes": 0
+    },
+    {
       "id": 404233806,
       "contestId": 1899,
       "creationTimeSeconds": 1798744061,
